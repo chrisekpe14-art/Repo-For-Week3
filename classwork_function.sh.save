@@ -1,0 +1,30 @@
+#!/bin/bash
+
+Logfile="classwork.log"
+grep "Failed password" "$logfile"
+
+
+echo "==Failed Password=="
+# Define the function
+check_failed_passwords() {
+    echo "=== FAILED LOGIN PASSWORD ==="
+
+    FAIL_COUNT=$(grep -c "Failed password" $LOG_FILE)
+
+    echo "Total failed attempts: $FAIL_COUNT"
+
+    if [ $FAIL_COUNT -gt 15 ]
+    then
+        echo "WARNING: High number of failures — possible brute force"
+    else
+        echo "System Status: Normal"
+    fi
+}
+
+check_successful_logins() {
+    echo "=== SUCCESSFUL LOGIN ANALYSIS ==="
+
+    grep "Accepted password" $LOG_FILE | awk '{print $8, $10}'
+}
+
+

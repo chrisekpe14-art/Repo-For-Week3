@@ -1,0 +1,500 @@
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.4945] device (wlan0): supplicant interface state: inactive -> authenticating
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.4946] device (p2p-dev-wlan0): supplicant management interface state: inactive -> authenticating
+Jun 11 13:53:36 Chrispc kernel: wlan0: send auth to fc:3f:fc:09:e1:ac (try 1/3)
+Jun 11 13:53:36 Chrispc wpa_supplicant[1140]: wlan0: Trying to associate with fc:3f:fc:09:e1:ac (SSID='Chris Wifi' freq=2437 MHz)
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5142] device (wlan0): supplicant interface state: authenticating -> associating
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5143] device (p2p-dev-wlan0): supplicant management interface state: authenticating -> associating
+Jun 11 13:53:36 Chrispc kernel: wlan0: authenticated
+Jun 11 13:53:36 Chrispc kernel: wlan0: associate with fc:3f:fc:09:e1:ac (try 1/3)
+Jun 11 13:53:36 Chrispc kernel: wlan0: RX AssocResp from fc:3f:fc:09:e1:ac (capab=0x411 status=0 aid=2)
+Jun 11 13:53:36 Chrispc kernel: wlan0: associated
+Jun 11 13:53:36 Chrispc wpa_supplicant[1140]: wlan0: Associated with fc:3f:fc:09:e1:ac
+Jun 11 13:53:36 Chrispc wpa_supplicant[1140]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5589] device (wlan0): supplicant interface state: associating -> associated
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5589] device (p2p-dev-wlan0): supplicant management interface state: associating -> associated
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5774] device (wlan0): supplicant interface state: associated -> 4way_handshake
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.5775] device (p2p-dev-wlan0): supplicant management interface state: associated -> 4way_handshake
+Jun 11 13:53:36 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Activating via systemd: service name='org.a11y.Bus' unit='at-spi-dbus-bus.service' requested by ':1.9' (uid=118 pid=1247 comm="/usr/sbin/lightdm-gtk-greeter" label="unconfined")
+Jun 11 13:53:36 Chrispc systemd[1216]: Starting at-spi-dbus-bus.service - Accessibility services bus...
+Jun 11 13:53:36 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Successfully activated service 'org.a11y.Bus'
+Jun 11 13:53:36 Chrispc systemd[1216]: Started at-spi-dbus-bus.service - Accessibility services bus.
+Jun 11 13:53:36 Chrispc wpa_supplicant[1140]: wlan0: WPA: Key negotiation completed with fc:3f:fc:09:e1:ac [PTK=CCMP GTK=CCMP]
+Jun 11 13:53:36 Chrispc wpa_supplicant[1140]: wlan0: CTRL-EVENT-CONNECTED - Connection to fc:3f:fc:09:e1:ac completed [id=0 id_str=]
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.6945] device (wlan0): supplicant interface state: 4way_handshake -> completed
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.6946] device (wlan0): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "Chris Wifi"
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.6946] device (p2p-dev-wlan0): supplicant management interface state: 4way_handshake -> completed
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.6953] device (wlan0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.6971] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 13:53:36 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Daemon' unit='gvfs-daemon.service' requested by ':1.11' (uid=118 pid=1247 comm="/usr/sbin/lightdm-gtk-greeter" label="unconfined")
+Jun 11 13:53:36 Chrispc systemd[1216]: Starting gvfs-daemon.service - Virtual filesystem service...
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.7187] dhcp4 (wlan0): state changed new lease, address=192.168.0.110, acd pending
+Jun 11 13:53:36 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+Jun 11 13:53:36 Chrispc systemd[1216]: Started gvfs-daemon.service - Virtual filesystem service.
+Jun 11 13:53:36 Chrispc wireplumber[1248]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.8726] dhcp4 (wlan0): state changed new lease, address=192.168.0.110
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.8759] policy: set 'Chris Wifi' (wlan0) as default for IPv4 routing and DNS
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/ldac
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/aptx_hd
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_hd
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/aptx
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_g
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_g
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/sbc
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/sbc
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_1
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.8890] device (wlan0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_0
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_1
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_0
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/faststream
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/faststream_duplex
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_05
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.8981] device (wlan0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.8991] device (wlan0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_05
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.9001] manager: NetworkManager state is now CONNECTED_SITE
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_05_duplex
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.9029] device (wlan0): Activation: successful, device activated.
+Jun 11 13:53:36 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_05_duplex
+Jun 11 13:53:36 Chrispc NetworkManager[1029]: <info>  [1781182416.9052] manager: NetworkManager state is now CONNECTED_GLOBAL
+Jun 11 13:53:36 Chrispc wireplumber[1248]: wp-device: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+Jun 11 13:53:36 Chrispc wireplumber[1248]: s-monitors-libcamera: PipeWire's libcamera SPA plugin is missing or broken. Some camera types may not be supported.
+Jun 11 13:53:37 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.11' (uid=118 pid=1247 comm="/usr/sbin/lightdm-gtk-greeter" label="unconfined")
+Jun 11 13:53:37 Chrispc systemd[1216]: Starting gvfs-metadata.service - Virtual filesystem metadata service...
+Jun 11 13:53:37 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+Jun 11 13:53:37 Chrispc systemd[1216]: Started gvfs-metadata.service - Virtual filesystem metadata service.
+Jun 11 13:53:38 Chrispc at-spi-bus-launcher[1291]: dbus-daemon[1291]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=118 pid=1247 comm="/usr/sbin/lightdm-gtk-greeter" label="unconfined")
+Jun 11 13:53:38 Chrispc at-spi-bus-launcher[1291]: dbus-daemon[1291]: Successfully activated service 'org.a11y.atspi.Registry'
+Jun 11 13:53:38 Chrispc at-spi-bus-launcher[1466]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+Jun 11 13:53:38 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.8' (uid=118 pid=1248 comm="/usr/bin/wireplumber" label="unconfined")
+Jun 11 13:53:38 Chrispc systemd[1216]: Starting xdg-permission-store.service - sandboxed app permission store...
+Jun 11 13:53:38 Chrispc dbus-daemon[1245]: [session uid=118 pid=1245 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+Jun 11 13:53:38 Chrispc systemd[1216]: Started xdg-permission-store.service - sandboxed app permission store.
+Jun 11 13:53:38 Chrispc NetworkManager[1029]: <info>  [1781182418.5745] manager: startup complete
+Jun 11 13:53:38 Chrispc systemd[1]: Finished NetworkManager-wait-online.service - Network Manager Wait Online.
+Jun 11 13:53:38 Chrispc systemd[1]: Reached target network-online.target - Network is Online.
+Jun 11 13:53:38 Chrispc systemd[1]: Starting docker.service - Docker Application Container Engine...
+Jun 11 13:53:38 Chrispc systemd[1]: Starting rpc-statd-notify.service - Notify NFS peers of a restart...
+Jun 11 13:53:38 Chrispc systemd[1]: Starting tor@default.service - Anonymizing overlay network for TCP...
+Jun 11 13:53:38 Chrispc sm-notify[1477]: Version 2.8.5 starting
+Jun 11 13:53:38 Chrispc systemd[1]: Started rpc-statd-notify.service - Notify NFS peers of a restart.
+Jun 11 13:53:38 Chrispc tor[1479]: Jun 11 13:53:38.723 [notice] Tor 0.4.9.8 running on Linux with Libevent 2.1.12-stable, OpenSSL 3.5.5, Zlib 1.3.1, Liblzma 5.8.2, Libzstd 1.5.7 and Glibc 2.42 as libc.
+Jun 11 13:53:38 Chrispc tor[1479]: Jun 11 13:53:38.723 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Jun 11 13:53:38 Chrispc tor[1479]: Jun 11 13:53:38.724 [notice] Read configuration file "/usr/share/tor/tor-service-defaults-torrc".
+Jun 11 13:53:38 Chrispc tor[1479]: Jun 11 13:53:38.725 [notice] Read configuration file "/etc/tor/torrc".
+Jun 11 13:53:38 Chrispc tor[1479]: Configuration was valid
+Jun 11 13:53:38 Chrispc kernel: audit: type=1400 audit(1781182418.808:2): apparmor="DENIED" operation="change_onexec" class="file" info="label not found" error=-2 profile="unconfined" name="system_tor" pid=1482 comm="(tor)"
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.836 [notice] Tor 0.4.9.8 running on Linux with Libevent 2.1.12-stable, OpenSSL 3.5.5, Zlib 1.3.1, Liblzma 5.8.2, Libzstd 1.5.7 and Glibc 2.42 as libc.
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.836 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.836 [notice] Read configuration file "/usr/share/tor/tor-service-defaults-torrc".
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.836 [notice] Read configuration file "/etc/tor/torrc".
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.841 [notice] Opening Socks listener on 127.0.0.1:9050
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.841 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.841 [notice] Opening Control listener on 127.0.0.1:9051
+Jun 11 13:53:38 Chrispc tor[1482]: Jun 11 13:53:38.841 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+Jun 11 13:53:38 Chrispc Tor[1482]: OpenSSL version from headers does not match the version we're running with. If you get weird crashes, that might be why. (Compiled with 30600020: OpenSSL 3.6.2 7 Apr 2026; running with 30500050: 3.5.5).
+Jun 11 13:53:38 Chrispc Tor[1482]: Tor 0.4.9.8 running on Linux with Libevent 2.1.12-stable, OpenSSL 3.5.5, Zlib 1.3.1, Liblzma 5.8.2, Libzstd 1.5.7 and Glibc 2.42 as libc.
+Jun 11 13:53:38 Chrispc Tor[1482]: Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Jun 11 13:53:38 Chrispc Tor[1482]: Read configuration file "/usr/share/tor/tor-service-defaults-torrc".
+Jun 11 13:53:38 Chrispc Tor[1482]: Read configuration file "/etc/tor/torrc".
+Jun 11 13:53:38 Chrispc Tor[1482]: Opening Socks listener on 127.0.0.1:9050
+Jun 11 13:53:38 Chrispc Tor[1482]: Opened Socks listener connection (ready) on 127.0.0.1:9050
+Jun 11 13:53:38 Chrispc Tor[1482]: Opening Control listener on 127.0.0.1:9051
+Jun 11 13:53:38 Chrispc Tor[1482]: Opened Control listener connection (ready) on 127.0.0.1:9051
+Jun 11 13:53:38 Chrispc Tor[1482]: Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.007198989+01:00" level=info msg="Starting up"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.010094685+01:00" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.011279566+01:00" level=info msg="CDI directory does not exist, skipping" dir=/var/run/cdi
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.011307480+01:00" level=info msg="CDI directory does not exist, skipping" dir=/etc/cdi
+Jun 11 13:53:39 Chrispc kernel: audit: type=1400 audit(1781182419.100:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1508 comm="apparmor_parser"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.109082123+01:00" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.118640468+01:00" level=info msg="Loading containers: start."
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.121350785+01:00" level=info msg="NRI is disabled"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.121381017+01:00" level=info msg="Starting daemon with containerd snapshotter integration enabled"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.127535064+01:00" level=info msg="Restoring containers: start."
+Jun 11 13:53:39 Chrispc Tor[1482]: Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.212866819+01:00" level=info msg="Deleting nftables IPv4 rules" error="exit status 1" output="Error: Could not process rule: No such file or directory\ndelete table ip docker-bridges"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.228846187+01:00" level=info msg="Deleting nftables IPv6 rules" error="exit status 1" output="Error: Could not process rule: No such file or directory\ndelete table ip6 docker-bridges"
+Jun 11 13:53:39 Chrispc kernel: Initializing XFRM netlink socket
+Jun 11 13:53:39 Chrispc Tor[1482]: Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:P-224
+Jun 11 13:53:39 Chrispc Tor[1482]: Bootstrapped 0% (starting): Starting
+Jun 11 13:53:39 Chrispc kernel: bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.5972] manager: (docker0): new Bridge device (/org/freedesktop/NetworkManager/Devices/5)
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6667] device (docker0): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6672] device (docker0): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6678] device (docker0): Activation: starting connection 'docker0' (14d83410-6e97-444c-9589-765eab0816b3)
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6680] device (docker0): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6682] device (docker0): state change: prepare -> config (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6685] device (docker0): state change: config -> ip-config (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6687] device (docker0): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6702] device (docker0): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6704] device (docker0): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+Jun 11 13:53:39 Chrispc NetworkManager[1029]: <info>  [1781182419.6708] device (docker0): Activation: successful, device activated.
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.907955194+01:00" level=info msg="Loading containers: done."
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.924254352+01:00" level=info msg="Docker daemon" commit=285b471 containerd-snapshotter=true storage-driver=overlayfs version=29.5.3
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.924714250+01:00" level=info msg="Initializing buildkit"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.948177243+01:00" level=info msg="Completed buildkit initialization"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.956004713+01:00" level=info msg="Daemon has completed initialization"
+Jun 11 13:53:39 Chrispc dockerd[1476]: time="2026-06-11T13:53:39.956082334+01:00" level=info msg="API listen on /run/docker.sock"
+Jun 11 13:53:39 Chrispc systemd[1]: Started docker.service - Docker Application Container Engine.
+Jun 11 13:53:39 Chrispc systemd[1]: Reached target multi-user.target - Multi-User System.
+Jun 11 13:53:39 Chrispc systemd[1]: Reached target graphical.target - Graphical Interface.
+Jun 11 13:53:40 Chrispc Tor[1482]: Starting with guard context "default"
+Jun 11 13:53:40 Chrispc Tor[1482]: Signaled readiness to systemd
+Jun 11 13:53:40 Chrispc systemd[1]: Started tor@default.service - Anonymizing overlay network for TCP.
+Jun 11 13:53:40 Chrispc systemd[1]: Startup finished in 9.863s (firmware) + 8.203s (loader) + 5.599s (kernel) + 11.973s (userspace) = 35.641s.
+Jun 11 13:53:41 Chrispc Tor[1482]: Bootstrapped 5% (conn): Connecting to a relay
+Jun 11 13:53:41 Chrispc Tor[1482]: Opening Control listener on /run/tor/control
+Jun 11 13:53:41 Chrispc Tor[1482]: Opened Control listener connection (ready) on /run/tor/control
+Jun 11 13:53:41 Chrispc Tor[1482]: Bootstrapped 10% (conn_done): Connected to a relay
+Jun 11 13:53:42 Chrispc Tor[1482]: Bootstrapped 14% (handshake): Handshaking with a relay
+Jun 11 13:53:42 Chrispc Tor[1482]: Bootstrapped 15% (handshake_done): Handshake with a relay done
+Jun 11 13:53:42 Chrispc Tor[1482]: Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+Jun 11 13:53:42 Chrispc Tor[1482]: Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+Jun 11 13:53:42 Chrispc Tor[1482]: Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+Jun 11 13:53:43 Chrispc Tor[1482]: Bootstrapped 100% (done): Done
+Jun 11 13:53:49 Chrispc systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 13:53:52 Chrispc lightdm[1720]: gkr-pam: unable to locate daemon control file
+Jun 11 13:53:52 Chrispc lightdm[1720]: gkr-pam: stashed password to try later in open session
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1208 (lightdm) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1247 (lightdm-gtk-gre) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1357 (bwrap) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1358 (bwrap) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1359 (glycin-image-rs) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1364 (bwrap) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1365 (bwrap) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc systemd[1]: session-c1.scope: Killing process 1366 (glycin-svg) with signal SIGTERM.
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/ldac
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/aptx_hd
+Jun 11 13:53:52 Chrispc systemd[1]: Stopping session-c1.scope - Session c1 of User lightdm...
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_hd
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/aptx
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_g
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_g
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/sbc
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/sbc
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_1
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_0
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_1
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_0
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/faststream
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/faststream_duplex
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_05
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_05
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSink/opus_05_duplex
+Jun 11 13:53:52 Chrispc bluetoothd[987]: Endpoint unregistered: sender=:1.24 path=/MediaEndpoint/A2DPSource/opus_05_duplex
+Jun 11 13:53:53 Chrispc lightdm[1208]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+Jun 11 13:53:53 Chrispc lightdm[1208]: pam_unix(lightdm-greeter:session): session closed for user lightdm
+Jun 11 13:53:53 Chrispc systemd[1]: session-c1.scope: Deactivated successfully.
+Jun 11 13:53:53 Chrispc systemd[1]: Stopped session-c1.scope - Session c1 of User lightdm.
+Jun 11 13:53:53 Chrispc systemd[1]: session-c1.scope: Consumed 2.187s CPU time over 16.801s wall clock time, 121.6M memory peak.
+Jun 11 13:53:53 Chrispc systemd-logind[999]: Removed session c1.
+Jun 11 13:53:53 Chrispc lightdm[1720]: pam_unix(lightdm:session): session opened for user chris(uid=1000) by chris(uid=0)
+Jun 11 13:53:53 Chrispc systemd-logind[999]: New session '2' of user 'chris' with class 'user' and type 'x11'.
+Jun 11 13:53:53 Chrispc systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+Jun 11 13:53:53 Chrispc systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+Jun 11 13:53:53 Chrispc systemd[1216]: Reached target sound.target - Sound Card.
+Jun 11 13:53:53 Chrispc systemd[1]: sys-devices-virtual-misc-rfkill.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Unit systemd-rfkill.socket is masked.
+Jun 11 13:53:53 Chrispc systemd[1]: sys-devices-virtual-misc-rfkill.device: Failed to enqueue SYSTEMD_WANTS job, ignoring: Unit systemd-rfkill.socket is masked.
+Jun 11 13:53:53 Chrispc systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+Jun 11 13:53:53 Chrispc systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+Jun 11 13:53:53 Chrispc (systemd)[1753]: pam_unix(systemd-user:session): session opened for user chris(uid=1000) by chris(uid=0)
+Jun 11 13:53:53 Chrispc systemd-logind[999]: New session '3' of user 'chris' with class 'manager' and type 'unspecified'.
+Jun 11 13:53:53 Chrispc systemd[1753]: Queued start job for default target default.target.
+Jun 11 13:53:53 Chrispc systemd[1753]: Created slice app.slice - User Application Slice.
+Jun 11 13:53:53 Chrispc systemd[1753]: Created slice session.slice - User Core Session Slice.
+Jun 11 13:53:53 Chrispc systemd[1753]: Reached target paths.target - Paths.
+Jun 11 13:53:53 Chrispc systemd[1753]: Reached target timers.target - Timers.
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on dirmngr.socket - GnuPG network certificate management daemon.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gnome-keyring-daemon.socket - GNOME Keyring daemon.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on keyboxd.socket - GnuPG public key management service.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on pipewire.socket - PipeWire Multimedia System Sockets.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on snapd.session-agent.socket - REST API socket for snapd user session agent.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on speech-dispatcher.socket - Speech Dispatcher Socket.
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on systemd-ask-password.socket - Query the User Interactively for a Password.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting gcr-ssh-agent.socket - GCR ssh-agent wrapper...
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Jun 11 13:53:53 Chrispc systemd[1753]: Listening on gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Jun 11 13:53:53 Chrispc systemd[1753]: Reached target sockets.target - Sockets.
+Jun 11 13:53:53 Chrispc systemd[1753]: Reached target basic.target - Basic System.
+Jun 11 13:53:53 Chrispc systemd[1]: Started user@1000.service - User Manager for UID 1000.
+Jun 11 13:53:53 Chrispc systemd[1753]: Starting dbus.service - D-Bus User Message Bus...
+Jun 11 13:53:53 Chrispc systemd[1]: Started session-2.scope - Session 2 of User chris.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started pipewire.service - PipeWire Multimedia Service.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started gnome-keyring-daemon.service - GNOME Keyring daemon.
+Jun 11 13:53:53 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] AppArmor D-Bus mediation is enabled
+Jun 11 13:53:53 Chrispc systemd[1753]: Started dbus.service - D-Bus User Message Bus.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started wireplumber.service - Multimedia Service Session Manager.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started filter-chain.service - PipeWire filter chain daemon.
+Jun 11 13:53:53 Chrispc systemd[1753]: Started pipewire-pulse.service - PipeWire PulseAudio.
+Jun 11 13:53:53 Chrispc systemd[1753]: Reached target default.target - Main User Target.
+Jun 11 13:53:53 Chrispc systemd[1753]: Startup finished in 457ms.
+Jun 11 13:53:53 Chrispc gnome-keyring-daemon[1784]: GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1782 of process 1782 owned by '1000' high priority at nice level -11.
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1794 of process 1782 owned by '1000' RT at priority 20.
+Jun 11 13:53:53 Chrispc lightdm[1720]: gkr-pam: unlocked login keyring
+Jun 11 13:53:53 Chrispc lightdm[1720]: Failed to write utmpx: No such file or directory
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1786 of process 1786 owned by '1000' high priority at nice level -11.
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1790 of process 1790 owned by '1000' high priority at nice level -11.
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1810 of process 1790 owned by '1000' RT at priority 20.
+Jun 11 13:53:53 Chrispc rtkit-daemon[1253]: Successfully made thread 1819 of process 1786 owned by '1000' RT at priority 20.
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.a11y.Bus' unit='at-spi-dbus-bus.service' requested by ':1.16' (uid=1000 pid=1797 comm="xfce4-session" label="unconfined")
+Jun 11 13:53:54 Chrispc systemd[1753]: Starting at-spi-dbus-bus.service - Accessibility services bus...
+Jun 11 13:53:54 Chrispc wireplumber[1786]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.a11y.Bus'
+Jun 11 13:53:54 Chrispc systemd[1753]: Started at-spi-dbus-bus.service - Accessibility services bus.
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/ldac
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/aptx_hd
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx_hd
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/aptx
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/opus_g
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/opus_g
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/sbc
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/sbc
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx_ll_1
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx_ll_0
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_1
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/aptx_ll_duplex_0
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/faststream
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/faststream_duplex
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/opus_05
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.xfce.Xfconf' unit='xfconfd.service' requested by ':1.19' (uid=1000 pid=1797 comm="xfce4-session" label="unconfined")
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/opus_05
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSink/opus_05_duplex
+Jun 11 13:53:54 Chrispc bluetoothd[987]: Endpoint registered: sender=:1.39 path=/MediaEndpoint/A2DPSource/opus_05_duplex
+Jun 11 13:53:54 Chrispc systemd[1753]: Starting xfconfd.service - Xfce configuration service...
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+Jun 11 13:53:54 Chrispc systemd[1753]: Started xfconfd.service - Xfce configuration service.
+Jun 11 13:53:54 Chrispc at-spi-bus-launcher[1884]: dbus-daemon[1884]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=1797 comm="xfce4-session" label="unconfined")
+Jun 11 13:53:54 Chrispc at-spi-bus-launcher[1884]: dbus-daemon[1884]: Successfully activated service 'org.a11y.atspi.Registry'
+Jun 11 13:53:54 Chrispc at-spi-bus-launcher[1896]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+Jun 11 13:53:54 Chrispc wireplumber[1786]: wp-device: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+Jun 11 13:53:54 Chrispc wireplumber[1786]: s-monitors-libcamera: PipeWire's libcamera SPA plugin is missing or broken. Some camera types may not be supported.
+Jun 11 13:53:54 Chrispc systemd[1753]: Started gpg-agent.service - GnuPG cryptographic agent and passphrase cache.
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: using fd 3 for std socket (/run/user/1000/gnupg/S.gpg-agent)
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: using fd 4 for extra socket (/run/user/1000/gnupg/S.gpg-agent.extra)
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: using fd 5 for browser socket (/run/user/1000/gnupg/S.gpg-agent.browser)
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: using fd 6 for ssh socket (/run/user/1000/gnupg/S.gpg-agent.ssh)
+Jun 11 13:53:54 Chrispc gpg-agent[1907]: listening on: std=3 extra=4 browser=5 ssh=6
+Jun 11 13:53:54 Chrispc systemd[1753]: Started gpg-agent.service - GnuPG cryptographic agent and passphrase cache.
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: using fd 3 for std socket (/run/user/1000/gnupg/S.gpg-agent)
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: using fd 4 for extra socket (/run/user/1000/gnupg/S.gpg-agent.extra)
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: using fd 5 for browser socket (/run/user/1000/gnupg/S.gpg-agent.browser)
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: using fd 6 for ssh socket (/run/user/1000/gnupg/S.gpg-agent.ssh)
+Jun 11 13:53:54 Chrispc gpg-agent[1912]: listening on: std=3 extra=4 browser=5 ssh=6
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Daemon' unit='gvfs-daemon.service' requested by ':1.23' (uid=1000 pid=1915 comm="xfwm4" label="unconfined")
+Jun 11 13:53:54 Chrispc systemd[1753]: Starting gvfs-daemon.service - Virtual filesystem service...
+Jun 11 13:53:54 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+Jun 11 13:53:54 Chrispc systemd[1753]: Started gvfs-daemon.service - Virtual filesystem service.
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='ca.desrt.dconf' unit='dconf.service' requested by ':1.26' (uid=1000 pid=1952 comm="xfsettingsd" label="unconfined")
+Jun 11 13:53:55 Chrispc systemd[1753]: Starting dconf.service - User preferences database...
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.10' (uid=1000 pid=1786 comm="/usr/bin/wireplumber" label="unconfined")
+Jun 11 13:53:55 Chrispc systemd[1753]: Starting xdg-permission-store.service - sandboxed app permission store...
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+Jun 11 13:53:55 Chrispc systemd[1753]: Started dconf.service - User preferences database.
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+Jun 11 13:53:55 Chrispc systemd[1753]: Started xdg-permission-store.service - sandboxed app permission store.
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.23' (uid=1000 pid=1915 comm="xfwm4" label="unconfined")
+Jun 11 13:53:55 Chrispc systemd[1753]: Starting gvfs-metadata.service - Virtual filesystem metadata service...
+Jun 11 13:53:55 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+Jun 11 13:53:55 Chrispc systemd[1753]: Started gvfs-metadata.service - Virtual filesystem metadata service.
+Jun 11 13:53:56 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='org.freedesktop.UPower' unit='upower.service' requested by ':1.45' (uid=1000 pid=2048 comm="/usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0" label="unconfined")
+Jun 11 13:53:56 Chrispc systemd[1]: Starting upower.service - Daemon for power management...
+Jun 11 13:53:56 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.Notifications' unit='xfce4-notifyd.service' requested by ':1.39' (uid=1000 pid=2046 comm="/usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0" label="unconfined")
+Jun 11 13:53:56 Chrispc systemd[1753]: Starting xfce4-notifyd.service - XFCE notifications service...
+Jun 11 13:53:56 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.xfce.Notifyd' unit='xfce4-notifyd.service' requested by ':1.38' (uid=1000 pid=2047 comm="/usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0" label="unconfined")
+Jun 11 13:53:56 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.Notifications'
+Jun 11 13:53:56 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.xfce.Notifyd'
+Jun 11 13:53:56 Chrispc systemd[1753]: Started xfce4-notifyd.service - XFCE notifications service.
+Jun 11 13:53:56 Chrispc dbus-daemon[988]: [system] Successfully activated service 'org.freedesktop.UPower'
+Jun 11 13:53:56 Chrispc systemd[1]: Started upower.service - Daemon for power management.
+Jun 11 13:53:56 Chrispc systemd[1]: Started pcscd.service - PC/SC Smart Card Daemon.
+Jun 11 13:53:56 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.thumbnails.Thumbnailer1' unit='tumblerd.service' requested by ':1.32' (uid=1000 pid=1981 comm="xfdesktop" label="unconfined")
+Jun 11 13:53:56 Chrispc systemd[1753]: Starting tumblerd.service - Thumbnailing service...
+Jun 11 13:53:56 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='org.freedesktop.ColorManager' unit='colord.service' requested by ':1.49' (uid=1000 pid=2441 comm="xiccd" label="unconfined")
+Jun 11 13:53:56 Chrispc systemd[1]: Starting colord.service - Manage, Install and Generate Color Profiles...
+Jun 11 13:53:56 Chrispc polkitd[991]: Registered Authentication Agent for unix-session:2 (system bus name :1.50 [/usr/libexec/polkit-mate-authentication-agent-1], object path /org/mate/PolicyKit1/AuthenticationAgent, locale en_NG)
+Jun 11 13:53:56 Chrispc dbus-daemon[988]: [system] Successfully activated service 'org.freedesktop.ColorManager'
+Jun 11 13:53:56 Chrispc systemd[1]: Started colord.service - Manage, Install and Generate Color Profiles.
+Jun 11 13:53:57 Chrispc NetworkManager[1029]: <info>  [1781182437.0513] agent-manager: agent[4f5614b2a15ea7db,:1.55/org.freedesktop.nm-applet/1000]: agent registered
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='net.hadess.PowerProfiles' unit='tlp-pd.service' requested by ':1.53' (uid=1000 pid=2455 comm="xfce4-power-manager" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1]: Starting tlp-pd.service - TLP profiles daemon API service...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.UDisks2VolumeMonitor' unit='gvfs-udisks2-volume-monitor.service' requested by ':1.47' (uid=1000 pid=2484 comm="/usr/lib/x86_64-linux-gnu/tumbler-1/tumblerd" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor...
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='org.freedesktop.UDisks2' unit='udisks2.service' requested by ':1.58' (uid=1000 pid=2723 comm="/usr/libexec/gvfs-udisks2-volume-monitor" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1]: Starting udisks2.service - Disk Manager...
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='org.freedesktop.Avahi' unit='dbus-org.freedesktop.Avahi.service' requested by ':1.59' (uid=974 pid=2673 comm="/usr/libexec/colord-sane" label="unconfined")
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activating via systemd: service name='org.freedesktop.Avahi' unit='dbus-org.freedesktop.Avahi.service' requested by ':1.60' (uid=974 pid=2673 comm="/usr/libexec/colord-sane" label="unconfined")
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Activation via systemd failed for unit 'dbus-org.freedesktop.Avahi.service': Unit dbus-org.freedesktop.Avahi.service not found.
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Successfully activated service 'net.hadess.PowerProfiles'
+Jun 11 13:53:57 Chrispc systemd[1]: Started tlp-pd.service - TLP profiles daemon API service.
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: TLP Profiles Daemon started.
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: Interfaces: org.freedesktop.UPower.PowerProfiles, net.hadess.PowerProfiles
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: Object path: /org/freedesktop/UPower/PowerProfiles
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: Arguments: {'debug': False}
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: Loglevel: info
+Jun 11 13:53:57 Chrispc tlp-pd[2663]: Initial profile: balanced
+Jun 11 13:53:57 Chrispc kernel: block nvme0n1: No UUID available providing old NGUID
+Jun 11 13:53:57 Chrispc pkexec[2738]: pam_unix(polkit-1:session): session opened for user root(uid=0) by chris(uid=1000)
+Jun 11 13:53:57 Chrispc pkexec[2738]: chris: Executing command [USER=root] [TTY=unknown] [CWD=/home/chris] [COMMAND=/usr/sbin/xfpm-power-backlight-helper --set-brightness-switch 0]
+Jun 11 13:53:57 Chrispc dbus-daemon[988]: [system] Successfully activated service 'org.freedesktop.UDisks2'
+Jun 11 13:53:57 Chrispc systemd[1]: Started udisks2.service - Disk Manager.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started gvfs-udisks2-volume-monitor.service - Virtual filesystem service - disk device monitor.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GPhoto2VolumeMonitor' unit='gvfs-gphoto2-volume-monitor.service' requested by ':1.47' (uid=1000 pid=2484 comm="/usr/lib/x86_64-linux-gnu/tumbler-1/tumblerd" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started gvfs-gphoto2-volume-monitor.service - Virtual filesystem service - digital camera monitor.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.MTPVolumeMonitor' unit='gvfs-mtp-volume-monitor.service' requested by ':1.47' (uid=1000 pid=2484 comm="/usr/lib/x86_64-linux-gnu/tumbler-1/tumblerd" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.bluez.obex' unit='obex.service' requested by ':1.54' (uid=1000 pid=2442 comm="/usr/bin/python3 /usr/bin/blueman-applet" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting obex.service - Bluetooth OBEX service...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started gvfs-mtp-volume-monitor.service - Virtual filesystem service - Media Transfer Protocol monitor.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.AfcVolumeMonitor' unit='gvfs-afc-volume-monitor.service' requested by ':1.47' (uid=1000 pid=2484 comm="/usr/lib/x86_64-linux-gnu/tumbler-1/tumblerd" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started gvfs-afc-volume-monitor.service - Virtual filesystem service - Apple File Conduit monitor.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gtk.vfs.GoaVolumeMonitor' unit='gvfs-goa-volume-monitor.service' requested by ':1.47' (uid=1000 pid=2484 comm="/usr/lib/x86_64-linux-gnu/tumbler-1/tumblerd" label="unconfined")
+Jun 11 13:53:57 Chrispc obexd[2760]: OBEX daemon 5.84
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor...
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.bluez.obex'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started obex.service - Bluetooth OBEX service.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.60' (uid=1000 pid=2760 comm="/usr/libexec/bluetooth/obexd" label="unconfined")
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activation via systemd failed for unit 'evolution-source-registry.service': Unit evolution-source-registry.service not found.
+Jun 11 13:53:57 Chrispc obexd[2760]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.60' (uid=1000 pid=2760 comm="/usr/libexec/bluetooth/obexd" label="unconfined")
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activation via systemd failed for unit 'evolution-source-registry.service': Unit evolution-source-registry.service not found.
+Jun 11 13:53:57 Chrispc obexd[2760]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started gvfs-goa-volume-monitor.service - Virtual filesystem service - GNOME Online Accounts monitor.
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.thumbnails.Thumbnailer1'
+Jun 11 13:53:57 Chrispc systemd[1753]: Started tumblerd.service - Thumbnailing service.
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: GFileInfo created without standard::name
+Jun 11 13:53:57 Chrispc gvfsd-trash[2815]: file ../../../gio/gfileinfo.c: line 1713 (g_file_info_get_name): should not be reached
+Jun 11 13:53:57 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Desktop' unit='xdg-desktop-portal.service' requested by ':1.67' (uid=1000 pid=2814 comm="/usr/bin/qterminal" label="unconfined")
+Jun 11 13:53:57 Chrispc systemd[1753]: Starting xdg-desktop-portal.service - Portal service...
+Jun 11 13:53:58 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.portal.Documents' unit='xdg-document-portal.service' requested by ':1.68' (uid=1000 pid=2849 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+Jun 11 13:53:58 Chrispc systemd[1753]: Starting xdg-document-portal.service - flatpak document portal service...
+Jun 11 13:53:58 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+Jun 11 13:53:58 Chrispc systemd[1753]: Started xdg-document-portal.service - flatpak document portal service.
+Jun 11 13:53:58 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gtk' unit='xdg-desktop-portal-gtk.service' requested by ':1.68' (uid=1000 pid=2849 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+Jun 11 13:53:58 Chrispc systemd[1753]: Starting xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation)...
+Jun 11 13:53:58 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+Jun 11 13:53:58 Chrispc systemd[1753]: Started xdg-desktop-portal-gtk.service - Portal service (GTK/GNOME implementation).
+Jun 11 13:53:58 Chrispc dbus-daemon[1781]: [session uid=1000 pid=1781 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+Jun 11 13:53:58 Chrispc systemd[1753]: Started xdg-desktop-portal.service - Portal service.
+Jun 11 13:54:02 Chrispc systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Jun 11 13:54:03 Chrispc systemd-timesyncd[421]: Contacted time server 102.205.44.16:123 (2.debian.pool.ntp.org).
+Jun 11 13:54:03 Chrispc systemd-timesyncd[421]: Initial clock synchronization to Thu 2026-06-11 13:54:03.013526 WAT.
+Jun 11 13:54:03 Chrispc systemd[1]: Stopping user@118.service - User Manager for UID 118...
+Jun 11 13:54:03 Chrispc systemd[1216]: Activating special unit exit.target...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target default.target - Main User Target.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target sound.target - Sound Card.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping at-spi-dbus-bus.service - Accessibility services bus...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping filter-chain.service - PipeWire filter chain daemon...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping gvfs-daemon.service - Virtual filesystem service...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping gvfs-metadata.service - Virtual filesystem metadata service...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping pipewire-pulse.service - PipeWire PulseAudio...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping xdg-permission-store.service - sandboxed app permission store...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped filter-chain.service - PipeWire filter chain daemon.
+Jun 11 13:54:03 Chrispc systemd[1]: run-user-118-gvfs.mount: Deactivated successfully.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped pipewire-pulse.service - PipeWire PulseAudio.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped at-spi-dbus-bus.service - Accessibility services bus.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped gvfs-daemon.service - Virtual filesystem service.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped gvfs-metadata.service - Virtual filesystem metadata service.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped xdg-permission-store.service - sandboxed app permission store.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping wireplumber.service - Multimedia Service Session Manager...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped wireplumber.service - Multimedia Service Session Manager.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping dbus.service - D-Bus User Message Bus...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping pipewire.service - PipeWire Multimedia Service...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped dbus.service - D-Bus User Message Bus.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped pipewire.service - PipeWire Multimedia Service.
+Jun 11 13:54:03 Chrispc systemd[1216]: Removed slice session.slice - User Core Session Slice.
+Jun 11 13:54:03 Chrispc systemd[1216]: session.slice: Consumed 1.497s CPU time over 27.192s wall clock time, 36.3M memory peak.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target basic.target - Basic System.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target paths.target - Paths.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target sockets.target - Sockets.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopped target timers.target - Timers.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed dbus.socket - D-Bus User Message Bus Socket.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gnome-keyring-daemon.socket - GNOME Keyring daemon.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping gpg-agent.socket - GnuPG cryptographic agent and passphrase cache...
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed keyboxd.socket - GnuPG public key management service.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed pipewire-pulse.socket - PipeWire PulseAudio.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed pipewire.socket - PipeWire Multimedia System Sockets.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed snapd.session-agent.socket - REST API socket for snapd user session agent.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed speech-dispatcher.socket - Speech Dispatcher Socket.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed systemd-ask-password.socket - Query the User Interactively for a Password.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed gcr-ssh-agent.socket - GCR ssh-agent wrapper.
+Jun 11 13:54:03 Chrispc systemd[1216]: Stopping ssh-agent.socket - OpenSSH Agent socket...
+Jun 11 13:54:03 Chrispc systemd[1216]: Closed ssh-agent.socket - OpenSSH Agent socket.
+Jun 11 13:54:03 Chrispc systemd[1216]: Removed slice app.slice - User Application Slice.
+Jun 11 13:54:03 Chrispc systemd[1216]: Reached target shutdown.target - Shutdown.
+Jun 11 13:54:03 Chrispc systemd[1216]: Finished systemd-exit.service - Exit the Session.
+Jun 11 13:54:03 Chrispc systemd[1216]: Reached target exit.target - Exit the Session.
+Jun 11 13:54:03 Chrispc (sd-pam)[1218]: pam_unix(systemd-user:session): session closed for user lightdm
+Jun 11 13:54:03 Chrispc systemd-logind[999]: Removed session 1.
+Jun 11 13:54:03 Chrispc systemd[1]: user@118.service: Deactivated successfully.
+Jun 11 13:54:03 Chrispc systemd[1]: Stopped user@118.service - User Manager for UID 118.
+Jun 11 13:54:03 Chrispc systemd[1]: user@118.service: Consumed 2.413s CPU time over 27.806s wall clock time, 47.2M memory peak.
+Jun 11 13:54:03 Chrispc systemd[1]: Stopping user-runtime-dir@118.service - User Runtime Directory /run/user/118...
+Jun 11 13:54:04 Chrispc systemd[1]: run-user-118.mount: Deactivated successfully.
+Jun 11 13:54:04 Chrispc systemd[1]: user-runtime-dir@118.service: Deactivated successfully.
+Jun 11 13:54:04 Chrispc systemd[1]: Stopped user-runtime-dir@118.service - User Runtime Directory /run/user/118.
+Jun 11 13:54:04 Chrispc systemd[1]: Removed slice user-118.slice - User Slice of UID 118.
+Jun 11 13:54:04 Chrispc systemd[1]: user-118.slice: Consumed 4.671s CPU time over 27.961s wall clock time, 162.5M memory peak.
+Jun 11 13:54:58 Chrispc systemd[1]: pcscd.service: Deactivated successfully.
+Jun 11 13:55:01 Chrispc CRON[3536]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 13:55:01 Chrispc CRON[3543]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 11 13:55:01 Chrispc CRON[3536]: pam_unix(cron:session): session closed for user root
